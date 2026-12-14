@@ -1,6 +1,17 @@
 {
   "updates": [
     {
+      "date": "2026-12-14",
+      "keyword": "爱奇艺",
+      "platform": "xiaohongshu",
+      "count": 0,
+      "file": "2026-12-14_爱奇艺_xiaohongshu.json",
+      "analysisFile": "2026-12-14_爱奇艺_xiaohongshu_analysis.md",
+      "insightsFile": "2026-12-14_爱奇艺_xiaohongshu_insights.json",
+      "timestamp": "2026-12-14T00:45:16.381Z",
+      "insights": null
+    },
+    {
       "date": "2026-12-13",
       "keyword": "爱奇艺",
       "platform": "xiaohongshu",
@@ -317,17 +328,6 @@
       "analysisFile": "2026-11-15_爱奇艺_xiaohongshu_analysis.md",
       "insightsFile": "2026-11-15_爱奇艺_xiaohongshu_insights.json",
       "timestamp": "2026-11-15T00:45:17.392Z",
-      "insights": null
-    },
-    {
-      "date": "2026-11-14",
-      "keyword": "爱奇艺",
-      "platform": "xiaohongshu",
-      "count": 0,
-      "file": "2026-11-14_爱奇艺_xiaohongshu.json",
-      "analysisFile": "2026-11-14_爱奇艺_xiaohongshu_analysis.md",
-      "insightsFile": "2026-11-14_爱奇艺_xiaohongshu_insights.json",
-      "timestamp": "2026-11-14T00:45:16.495Z",
       "insights": null
     }
   ]
